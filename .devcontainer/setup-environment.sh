@@ -19,7 +19,7 @@ echo "Registering the Jupyter kernel..."
 
 conda run --name aai4323_hw12 python -m ipykernel install \
     --user \
-    --name aai4323_hw11 \
+    --name aai4323_hw12 \
     --display-name "Python (AAI4323_HW12)"
 
 echo "AAI4323_HW12 environment setup completed successfully."
